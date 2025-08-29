@@ -1,0 +1,1 @@
+# Finrix.Common.Definitions.Finance

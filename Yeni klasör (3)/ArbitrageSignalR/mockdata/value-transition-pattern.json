@@ -1,0 +1,195 @@
+[
+    {
+      "tradingChains": [[
+        {
+          "id": 1,
+          "tradingPathId": 1,
+          "pairId": 1,
+          "pair": { "id": 1, "asset1": { "name": "BTC" }, "asset2": { "name": "USDT" }, "exchange": { "name": "Binance" } },
+          "direction": "Buy",
+          "tradeOrder": 1,
+          "isStarter": true
+        },
+        {
+          "id": 2,
+          "tradingPathId": 1,
+          "pairId": 2,
+          "pair": { "id": 2, "asset1": { "name": "BTC" }, "asset2": { "name": "USDT" }, "exchange": { "name": "Coinbase" } },
+          "direction": "Sell",
+          "tradeOrder": 2,
+          "isStarter": false
+        }
+      ]]
+    },
+    {
+      "tradingChains": [
+        [
+          {
+            "id": 3,
+            "tradingPathId": 2,
+            "pairId": 3,
+            "pair": { "id": 3, "asset1": { "name": "ETH" }, "asset2": { "name": "USDT" }, "exchange": { "name": "Kraken" } },
+            "direction": "Buy",
+            "tradeOrder": 1,
+            "isStarter": true
+          },
+          {
+            "id": 4,
+            "tradingPathId": 2,
+            "pairId": 4,
+            "pair": { "id": 4, "asset1": { "name": "ETH" }, "asset2": { "name": "USDT" }, "exchange": { "name": "Bybit" } },
+            "direction": "Sell",
+            "tradeOrder": 2,
+            "isStarter": false
+          }
+        ],
+        [
+          {
+            "id": 5,
+            "tradingPathId": 2,
+            "pairId": 5,
+            "pair": { "id": 5, "asset1": { "name": "ADA" }, "asset2": { "name": "USDT" }, "exchange": { "name": "KuCoin" } },
+            "direction": "Buy",
+            "tradeOrder": 1,
+            "isStarter": true
+          },
+          {
+            "id": 6,
+            "tradingPathId": 2,
+            "pairId": 6,
+            "pair": { "id": 6, "asset1": { "name": "ADA" }, "asset2": { "name": "USDT" }, "exchange": { "name": "OKX" } },
+            "direction": "Sell",
+            "tradeOrder": 2,
+            "isStarter": false
+          }
+        ]
+      ]
+    },
+    {
+      "tradingChains": [[
+        {
+          "id": 7,
+          "tradingPathId": 3,
+          "pairId": 7,
+          "pair": { "id": 7, "asset1": { "name": "SOL" }, "asset2": { "name": "USDT" }, "exchange": { "name": "Gate.io" } },
+          "direction": "Buy",
+          "tradeOrder": 1,
+          "isStarter": true
+        },
+        {
+          "id": 8,
+          "tradingPathId": 3,
+          "pairId": 8,
+          "pair": { "id": 8, "asset1": { "name": "SOL" }, "asset2": { "name": "USDT" }, "exchange": { "name": "Huobi" } },
+          "direction": "Sell",
+          "tradeOrder": 2,
+          "isStarter": false
+        },
+        {
+          "id": 9,
+          "tradingPathId": 3,
+          "pairId": 9,
+          "pair": { "id": 9, "asset1": { "name": "SOL" }, "asset2": { "name": "USDT" }, "exchange": { "name": "Bitfinex" } },
+          "direction": "Buy",
+          "tradeOrder": 3,
+          "isStarter": false
+        }
+      ]]
+    },
+    {
+      "tradingChains": [
+        [
+          {
+            "id": 10,
+            "tradingPathId": 4,
+            "pairId": 10,
+            "pair": { "id": 10, "asset1": { "name": "DOT" }, "asset2": { "name": "USDT" }, "exchange": { "name": "Deribit" } },
+            "direction": "Buy",
+            "tradeOrder": 1,
+            "isStarter": true
+          },
+          {
+            "id": 11,
+            "tradingPathId": 4,
+            "pairId": 11,
+            "pair": { "id": 11, "asset1": { "name": "LINK" }, "asset2": { "name": "USDT" }, "exchange": { "name": "Binance" } },
+            "direction": "Sell",
+            "tradeOrder": 2,
+            "isStarter": false
+          }
+        ],
+        [
+          {
+            "id": 12,
+            "tradingPathId": 4,
+            "pairId": 12,
+            "pair": { "id": 12, "asset1": { "name": "MATIC" }, "asset2": { "name": "USDT" }, "exchange": { "name": "Coinbase" } },
+            "direction": "Buy",
+            "tradeOrder": 1,
+            "isStarter": true
+          },
+          {
+            "id": 13,
+            "tradingPathId": 4,
+            "pairId": 13,
+            "pair": { "id": 13, "asset1": { "name": "MATIC" }, "asset2": { "name": "USDT" }, "exchange": { "name": "Kraken" } },
+            "direction": "Sell",
+            "tradeOrder": 2,
+            "isStarter": false
+          }
+        ],
+        [
+          {
+            "id": 14,
+            "tradingPathId": 4,
+            "pairId": 14,
+            "pair": { "id": 14, "asset1": { "name": "DOT" }, "asset2": { "name": "USDT" }, "exchange": { "name": "Bybit" } },
+            "direction": "Buy",
+            "tradeOrder": 1,
+            "isStarter": true
+          }
+        ]
+      ]
+    },
+    {
+      "tradingChains": [[
+        {
+          "id": 15,
+          "tradingPathId": 5,
+          "pairId": 15,
+          "pair": { "id": 15, "asset1": { "name": "BTC" }, "asset2": { "name": "USD" }, "exchange": { "name": "Coinbase" } },
+          "direction": "Buy",
+          "tradeOrder": 1,
+          "isStarter": true
+        },
+        {
+          "id": 16,
+          "tradingPathId": 5,
+          "pairId": 16,
+          "pair": { "id": 16, "asset1": { "name": "ETH" }, "asset2": { "name": "USD" }, "exchange": { "name": "Kraken" } },
+          "direction": "Sell",
+          "tradeOrder": 2,
+          "isStarter": false
+        },
+        {
+          "id": 17,
+          "tradingPathId": 5,
+          "pairId": 17,
+          "pair": { "id": 17, "asset1": { "name": "ETH" }, "asset2": { "name": "USD" }, "exchange": { "name": "Bybit" } },
+          "direction": "Buy",
+          "tradeOrder": 3,
+          "isStarter": false
+        },
+        {
+          "id": 18,
+          "tradingPathId": 5,
+          "pairId": 18,
+          "pair": { "id": 18, "asset1": { "name": "BTC" }, "asset2": { "name": "USD" }, "exchange": { "name": "KuCoin" } },
+          "direction": "Sell",
+          "tradeOrder": 4,
+          "isStarter": false
+        }
+      ]]
+    }
+  ]
+  

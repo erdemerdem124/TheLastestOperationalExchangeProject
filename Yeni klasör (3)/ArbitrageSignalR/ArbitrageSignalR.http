@@ -1,0 +1,6 @@
+@ArbitrageSignalR_HostAddress = http://localhost:5109
+
+GET {{ArbitrageSignalR_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

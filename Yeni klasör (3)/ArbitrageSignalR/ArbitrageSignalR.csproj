@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Models\Comparers\**" />
+    <Compile Remove="Models\Enums\**" />
+    <Compile Remove="Models\Model\**" />
+    <Content Remove="Models\Comparers\**" />
+    <Content Remove="Models\Enums\**" />
+    <Content Remove="Models\Model\**" />
+    <EmbeddedResource Remove="Models\Comparers\**" />
+    <EmbeddedResource Remove="Models\Enums\**" />
+    <EmbeddedResource Remove="Models\Model\**" />
+    <None Remove="Models\Comparers\**" />
+    <None Remove="Models\Enums\**" />
+    <None Remove="Models\Model\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Models\arbitrage-transaction.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="12.0.1" />
+    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.4" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Finrix.Common.Definitions.Finance\Finrix.Common.Definitions.Finance.csproj" />
+    <ProjectReference Include="..\UMS.Common.Base\UMS.Common.Base.csproj" />
+    <ProjectReference Include="..\UMS.Common.Utilities\UMS.Common.Utilities.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Update="mockdata\*.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

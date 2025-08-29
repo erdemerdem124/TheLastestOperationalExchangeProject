@@ -1,0 +1,8 @@
+﻿namespace Finrix.Common.Definitions.Finance.Enums
+{
+    public enum SizeType
+    {
+        Ask,
+        Bid
+    }
+}

@@ -1,0 +1,5 @@
+kportföy= asset.js ve assetwidget.js TAMAMLANDI
+kislemler = arbitrage.js ve atbitragewidget.js SİGNALHUB KISMI ÇALIŞIYOR FAKAT ANA UYGULAMADAKİ JS KISMI VERİ ALMIYOR YADA GÖSTERMİYOR
+közet=arbitragesummary.js ve arbitragesummarywidget.js TAMAMLANDI
+Kfırsatlar=arbitrageopportunity.js ve arbitrageopportunitywidget.js başlanmadı
+kteknik= robotconfiguration.js ve robotconfigurationwidget.js başlanmadı
